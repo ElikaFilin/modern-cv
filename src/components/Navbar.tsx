@@ -18,6 +18,7 @@ const Navbar: React.FC = () => {
   const navLinks = [
     { name: 'Home', to: 'home' },
     { name: 'Experience', to: 'experience' },
+    { name: 'Projects', to: 'projects' },
     { name: 'Skills', to: 'skills' },
   ];
 

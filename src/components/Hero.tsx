@@ -79,6 +79,27 @@ const Hero: React.FC = () => {
             <SocialLink href={`https://t.me/${personal.telegram.replace('@', '')}`} icon={<FaTelegram />} />
             <SocialLink href={`tel:${personal.phone}`} icon={<FaPhone />} />
           </div>
+
+          <motion.a
+            href={cvData.resumeUrl}
+            download
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            style={{
+              display: 'inline-block',
+              marginTop: '2.5rem',
+              padding: '0.8rem 2rem',
+              background: 'var(--primary-color)',
+              color: 'white',
+              borderRadius: '2rem',
+              fontWeight: 600,
+              boxShadow: '0 4px 14px 0 rgba(59, 130, 246, 0.39)',
+              border: 'none',
+              cursor: 'pointer'
+            }}
+          >
+            Download CV
+          </motion.a>
         </motion.div>
       </div>
     </section>

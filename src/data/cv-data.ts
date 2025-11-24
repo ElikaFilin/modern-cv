@@ -92,5 +92,24 @@ export const cvData = {
     { name: "Webpack / Vite", category: "Tools" },
     { name: "Figma", category: "Tools" },
     { name: "CI/CD (GitHub Actions)", category: "Tools" }
-  ] as Skill[]
+  ] as Skill[],
+  projects: [
+    {
+      name: "Electron App with Auto-Update",
+      description: "A cross-platform desktop application built with Electron.js. Implemented a robust auto-update system, native OS integrations, and a complex responsive layout.",
+      technologies: ["Electron", "React", "Node.js", "GitHub Actions"]
+    },
+    {
+      name: "Real-time Analytics Dashboard",
+      description: "Interactive dashboard for visualizing complex datasets. Features include real-time data updates via WebSockets, custom filtering, and export capabilities.",
+      technologies: ["React", "D3.js", "WebSockets", "TypeScript"]
+    },
+    {
+      name: "IoT Device Manager",
+      description: "Web application for monitoring and controlling IoT devices. Integrated with AWS IoT Core and provided real-time status updates and remote control functionality.",
+      technologies: ["Vue.js", "AWS", "MQTT", "Node.js"]
+    }
+  ],
+  resumeUrl: "/cv.pdf"
 };
+
